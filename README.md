@@ -29,10 +29,6 @@ API's: Scraper API
 📦 Installation & Setup
 Prerequisites: Python 3.x, pip, virtualenv, Supabase account
 
-# Clone the repo
-git clone https://github.com/Sudhanshu-Nijap/amaze.git
-cd amaze
-
 # Create virtual environment
 python -m venv venv
 venv\Scripts\activate
