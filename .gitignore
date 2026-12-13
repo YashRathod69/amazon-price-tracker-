@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django & Celery runtime artifacts
+staticfiles/
+media/
+db.sqlite3
+celerybeat-schedule*
+dump.rdb
+
+# IDE & OS metadata
+.vscode/
+desktop.ini
+Thumbs.db
+.DS_Store
